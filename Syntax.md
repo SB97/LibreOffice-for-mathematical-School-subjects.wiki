@@ -83,3 +83,7 @@ x_{ 1/2 }=-p over 2 +- sqrt{( p over 2)^2-q}
 ```
 vec v=left ( stack { x_1 # x_2 # x_3 } right )
 ```
++ Gerade:
+```
+g: vec x = left ( stack { x_1 # x_2 # x_3 } right )+r*left ( stack { x_1 # x_2 # x_3 } right )
+```
