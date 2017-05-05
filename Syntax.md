@@ -5,6 +5,8 @@
   * [Allgemeiner Syntax](#allgemeiner-syntax)
   * [Sonderzeichen](#sonderzeichen)
   * [Mathematik](#mathematik)
+    * [Unsortiert](#unsortiert)
+    * [Vektoren](#vektoren)
 
 ### Legende
 + mit Zahl zu ersetzen: ``<?>``
@@ -32,6 +34,11 @@
 #### Griechisches Alphabet:
 
 ## Mathematik
+
+### Unsortiert
+
+
+
 + Matrix:
 ```
 left ( matrix { <?>#<?>#<?>##<?>#<?>#<?> } right)
@@ -64,4 +71,15 @@ f( x )a*cos( b(x+c) )+d
 ```
 x^2+px+q=0
 x_{ 1/2 }=-p over 2 +- sqrt{( p over 2)^2-q}
+```
+
+### Vektoren
+
++ Vektor Kordinate:
+```
+( x_1 mline x_2 mline x_3)
+```
++ Vektor:
+```
+vec v=left ( stack { x_1 # x_2 # x_3 } right )
 ```
