@@ -25,8 +25,7 @@
 + Kommandostrich (Notlöstung): ``->``
 + Wurzel:
   + Standard: ``sqrt{<?>}``
-  + N-te Wurzel: ❓
-
+  + N-te Wurzel: ``nroot{<?>}<?>``
 ## Sonderzeichen
 
 #### Sonstige Sonderzeichen:
@@ -42,7 +41,7 @@
 + Matrix:
 ```
 left ( matrix { <?>#<?>#<?>##<?>#<?>#<?> } right)
-
+```
 #: Trennteichen
 ##: Zeilen Trennzeichen
 ```
