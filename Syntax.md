@@ -31,6 +31,8 @@
 #### Sonstige Sonderzeichen:
 
 #### Griechisches Alphabet:
+- kleines Omega: `%omega`
+- großes Omega: `%Omega`
 
 ## Mathematik
 
