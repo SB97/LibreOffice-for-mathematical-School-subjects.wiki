@@ -32,7 +32,7 @@
 
 #### Griechisches Alphabet:
 - kleines Omega: `%omega`
-- großes Omega: `%Omega`
+- großes Omega: `%OMEGA`
 
 ## Mathematik
 
